@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-commerce Website</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img
+          src="C:\Users\Hadeel\Desktop\hhh\images\Asset 2@3x.png"
+          alt="logo"
+          width="25"
+          height="30"
+        />
+      </div>
+      <input
+        type="text"
+        class="search"
+        placeholder="Search products..."
+        id="searchInput"
+      />
+      <div class="cart-btn" id="cartBtn">
+        🛒<span class="cart-count" id="cartCount">0</span>
+      </div>
+    </nav>
+
+    <!-- Hero section -->
+    <section class="hero-container" id="hero">
+      <div class="hero-container__text">
+        <h1 class="hero-container__text-title">Welcome to plant world</h1>
+        <p class="hero-container__text-desc">
+          Find the best plants at unbeatable prices
+        </p>
+        <a class="hero-container__text-button" href="#main-list">Explore</a>
+      </div>
+    </section>
+
+    <main id="main-list"></main>
+    <!-- Products -->
+    <section class="products-section">
+      <h2>Recommended Products</h2>
+      <div class="products" id="recommendedProducts"></div>
+    </section>
+
+    <section class="products-section">
+      <h2>Popular Products</h2>
+      <div class="products" id="popularProducts"></div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="SidebarHeader">
+        <h2>Your Cart</h2>
+        <button id="closeBtn">close</button>
+      </div>
+
+      <div id="cartItems"></div>
+      <div class="cart-footer">
+        <p>Total: $<span id="cartTotal">0</span></p>
+        <button class="clear-btn" id="clearCart">Clear All</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p>Follow us on social media</p>
+      <p>&copy; <span id="year"></span> MyShop. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
